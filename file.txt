@@ -1,6 +1,6 @@
 line1
 line2
-line3
+line3 MODIFICATION OF EXISTING LINE
 line4
 line5
 A NEW LINE IN THIS FILE
